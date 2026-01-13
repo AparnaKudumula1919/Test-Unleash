@@ -4,6 +4,18 @@ A fullstack web application that allows users to load 3D point clouds, annotate 
 
 ![Point Cloud Annotator](https://img.shields.io/badge/React-18.2.0-blue) ![Express](https://img.shields.io/badge/Express-4.18.2-green) ![Node.js](https://img.shields.io/badge/Node.js-18+-green)
 
+## Screenshots
+
+### Application Interface
+
+![Point Cloud Annotator Interface](image.png)
+_Interactive 3D point cloud visualization with annotation panel showing multiple saved annotations_
+
+### API Documentation
+
+![Backend API Response](image-1.png)
+_Backend server root endpoint displaying available API endpoints_
+
 ## Features
 
 - Load and display LAZ point clouds using Potree viewer
