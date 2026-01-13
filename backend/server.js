@@ -97,6 +97,18 @@ app.delete('/api/annotations/:id', async (req, res) => {
     res.status(500).json({ error: 'Failed to delete annotation' });
   }
 });
+app.get('/', (req, res) => {
+  res.json({ 
+    message: 'Annotations API Server',
+    version: '1.0.0',
+    endpoints: {
+      health: 'GET /api/health',
+      annotations: 'GET /api/annotations',
+      createAnnotation: 'POST /api/annotations',
+      deleteAnnotation: 'DELETE /api/annotations/:id'
+    }
+  });
+});
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
